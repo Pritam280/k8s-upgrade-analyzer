@@ -7,7 +7,7 @@ spec:
   description: Retail Store Sample Application
   
   sourceRepos:
-    - 'https://github.com/LondheShubham153/retail-store-sample-app'
+    - 'https://github.com/Pritam280/k8s-upgrade-analyzer.git'
   
   destinations:
     - namespace: retail-store
