@@ -121,7 +121,7 @@ jobs:
         run: |
           SERVICE="${{ matrix.service }}"
           TAG="$(echo ${{ github.sha }} | cut -c1-7)"
-          ECR_REPO="${{ env.ECR_REPO }}"
+          ECR_REPO="${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ env.AWS_REGION }}.amazonaws.com/retail-store-${SERVICE}"
           VALUES_FILE="src/${SERVICE}/chart/values.yaml"
           
           echo "📝 Updating Helm values for ${SERVICE}"
