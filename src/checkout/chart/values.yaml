@@ -66,9 +66,9 @@ app:
 redis:
   create: false
   image:
-    repository: 220755213644.dkr.ecr.us-west-2.amazonaws.com/retail-store-checkout
+    repository: 882040517501.dkr.ecr.us-east-1.amazonaws.com/retail-store-checkout
     pullPolicy: IfNotPresent
-    tag: "4e06597"
+    tag: "7f7bfc1"
   service:
     type: ClusterIP
     port: 6379

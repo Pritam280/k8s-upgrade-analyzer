@@ -78,9 +78,9 @@ app:
 postgresql:
   create: false
   image:
-    repository: 220755213644.dkr.ecr.us-west-2.amazonaws.com/retail-store-orders
+    repository: 882040517501.dkr.ecr.us-east-1.amazonaws.com/retail-store-orders
     pullPolicy: IfNotPresent
-    tag: "3b4d73a"
+    tag: "745e4a1"
   service:
     type: ClusterIP
     port: 5432
@@ -99,9 +99,9 @@ postgresql:
 rabbitmq:
   create: false
   image:
-    repository: 220755213644.dkr.ecr.us-west-2.amazonaws.com/retail-store-orders
+    repository: 882040517501.dkr.ecr.us-east-1.amazonaws.com/retail-store-orders
     pullPolicy: IfNotPresent
-    tag: "3b4d73a"
+    tag: "745e4a1"
   service:
     type: ClusterIP
     amqp:
